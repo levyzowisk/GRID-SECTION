@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Barlow Semi Condensed", sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+section {
+    display: grid;
+    grid-template-areas: 
+    'roxo  roxo  cinza  white-aside'
+    'whites blue-black blue-black white-aside';
+    gap: 30px 40px;
+    padding: 30px 80px;
+}
+
+
+.roxo {
+    grid-area: roxo;
+    background-color: #733fc8;
+    
+    img{
+        border: 2px solid rgb(181, 109, 253);
+    }
+}
+
+.cinza {
+    grid-area: cinza;
+    background-color: #5a595c;
+    max-width: 240px;
+}
+
+.white-aside {
+    grid-area: white-aside;
+    background-color: white;
+    max-width: 220px;
+}
+
+.white {
+    grid-area: whites;
+    background-color: white;
+    max-width: 250px;
+
+}
+
+.blue-black{
+    grid-area: blue-black;
+    background-color: rgb(29, 30, 39);
+
+        
+    img{
+        border: 2px solid rgb(181, 109, 253);
+    }
+}
+
+.commun {
+    border-radius: 10px;
+    padding: 2em 1.5em;
+    
+    q {
+        color: white;
+    }
+}
+
+.commun  .person-info {
+        display: flex;
+        gap: 10px;
+
+         div {
+            display: flex;
+            flex-direction: column;
+            justify-content: start;
+        }
+        
+        figure img {
+            border-radius: 100%;
+        }
+
+}
+
+
+.commun p {
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    font-size: 14px;
+    color: white;
+    padding-bottom: 20px;
+
+}
+
+
+j
+.incoming {
+    color: #5a595c !important;
+}
+
+.person-text-white {
+    p {
+        font-size: 15px;
+        letter-spacing: 0px;
+        color: black;
+    }
+
+    q {
+        color: black;
+    }
+}
+
+.white-aside, .white {
+    box-shadow: 0px 0px 4px 3px rgba(0, 0, 0, 0.264);
+}
+
+.person-info {
+    h3 {
+    color: white;
+    }
+    p {
+        font-size: 10px;
+    }
+}
+
+.info-white h3{
+    color: rgb(61, 61, 61);
+}
